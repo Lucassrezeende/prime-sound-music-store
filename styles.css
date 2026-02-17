@@ -374,22 +374,196 @@ img{ display:block; max-width:100%; }
    Mobile : <= 640px
    ========================= */
 
-/* Tablet */
+/* Tablet (641px - 1023px) */
 @media (max-width: 1023px){
+  /* Header */
   .header__content{ flex-wrap: wrap; }
-  .search{ order: 3; width: 100%; max-width: none; }
-  .hero__content{ grid-template-columns: 1fr; }
-  .about{ grid-template-columns: 1fr; }
-  .products{ grid-template-columns: repeat(2, 1fr); }
-  .footer__content{ grid-template-columns: 1fr 1fr; }
+  .logo{ font-size: 18px; }
+  .search{ order: 3; width: 100%; max-width: none; margin-top: 8px; }
+  
+  /* Hero */
+  .hero__content{ grid-template-columns: 1fr; gap: 20px; padding: 32px 0; }
+  .hero__text h1{ font-size: 32px; }
+  .hero__text p{ font-size: 15px; }
+  .hero__card{ min-height: 200px; padding: 20px; }
+  
+  /* About */
+  .about{ grid-template-columns: 1fr; gap: 20px; }
+  
+  /* Products */
+  .products{ grid-template-columns: repeat(2, 1fr); gap: 14px; }
+  
+  /* Sections */
+  .section{ padding: 32px 0; }
+  .section__title{ font-size: 24px; }
+  
+  /* Footer */
+  .footer{ padding: 32px 0 20px; }
+  .footer__content{ 
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    padding: 20px 0;
+  }
 }
 
-/* Mobile */
+/* Mobile (até 640px) */
 @media (max-width: 640px){
-  .topbar__content{ flex-direction: column; align-items: flex-start; }
-  .actions{ width: 100%; overflow:auto; padding-bottom: 4px; }
-  .hero__text h1{ font-size: 26px; }
-  .hero__cta{ flex-direction: column; align-items: stretch; }
-  .products{ grid-template-columns: 1fr; }
-  .footer__content{ grid-template-columns: 1fr; }
+  /* Topbar */
+  .topbar__content{ 
+    flex-direction: column; 
+    align-items: flex-start;
+    gap: 6px;
+    padding: 10px 0;
+    font-size: 12px;
+  }
+  
+  /* Header */
+  .header__content{ 
+    flex-wrap: wrap; 
+    padding: 10px 0;
+    gap: 10px;
+  }
+  .logo{ font-size: 16px; }
+  .logo__mark{ width: 30px; height: 30px; font-size: 16px; }
+  .search{ 
+    order: 3; 
+    width: 100%; 
+    max-width: none;
+    margin-top: 8px;
+    gap: 8px;
+  }
+  .search input{ padding: 10px 12px; font-size: 13px; }
+  .search button{ padding: 10px 12px; font-size: 13px; }
+  
+  /* Actions */
+  .actions{ 
+    width: 100%;
+    overflow: auto;
+    padding-bottom: 4px;
+    gap: 6px;
+  }
+  .iconBtn{ 
+    padding: 8px 10px;
+    font-size: 13px;
+  }
+  .badge{ padding: 2px 6px; font-size: 11px; }
+  
+  /* Category Nav */
+  .catnav__item{ 
+    padding: 6px 10px;
+    font-size: 12px;
+  }
+  
+  /* Hero */
+  .hero{
+    border-bottom: none;
+    padding-bottom: 0;
+  }
+  .hero__content{ 
+    grid-template-columns: 1fr; 
+    gap: 16px; 
+    padding: 24px 0;
+  }
+  .hero__text h1{ 
+    font-size: 26px;
+    margin-bottom: 12px;
+  }
+  .hero__text p{ 
+    font-size: 14px;
+    margin-bottom: 16px;
+  }
+  .hero__cta{ 
+    flex-direction: column; 
+    align-items: stretch;
+    gap: 8px;
+    margin-bottom: 16px;
+  }
+  .hero__bullets{ 
+    padding-left: 16px;
+    font-size: 13px;
+    line-height: 1.7;
+  }
+  .hero__card{ 
+    min-height: 180px; 
+    padding: 16px;
+    gap: 8px;
+  }
+  .hero__cardTitle{ font-size: 18px; }
+  .hero__cardText{ font-size: 13px; }
+  
+  /* Sections */
+  .section{ 
+    padding: 24px 0;
+  }
+  .section__head{ 
+    margin-bottom: 16px;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .section__title{ 
+    font-size: 22px;
+    margin: 0;
+  }
+  .section__link{ font-size: 13px; }
+  
+  /* About */
+  .about{ 
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  .about__text{
+    font-size: 14px;
+    line-height: 1.7;
+  }
+  .about__text p{ margin-bottom: 12px; }
+  
+  /* Products */
+  .products{ 
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .card{ padding: 0; }
+  .card__title{ 
+    font-size: 14px;
+    padding: 10px 10px 0;
+  }
+  .card__desc{ 
+    font-size: 12px;
+    padding: 0 10px;
+    margin: 0;
+  }
+  .card__footer{ 
+    gap: 8px;
+    padding: 0 10px 10px;
+  }
+  .price{ font-size: 15px; }
+  
+  /* Buttons */
+  .btn{
+    padding: 10px 12px;
+    font-size: 13px;
+    border-radius: 4px;
+  }
+  
+  /* Footer */
+  .footer{ 
+    padding: 24px 0 16px;
+  }
+  .footer__content{ 
+    grid-template-columns: 1fr;
+    gap: 16px;
+    padding: 16px 0;
+  }
+  .footer__col strong{ 
+    font-size: 14px;
+    margin-bottom: 8px;
+  }
+  .footer__col a{ 
+    font-size: 13px;
+    padding: 4px 0;
+  }
+  .footer__bottom{ 
+    padding-top: 12px;
+    font-size: 12px;
+  }
 }

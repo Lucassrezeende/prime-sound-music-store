@@ -86,6 +86,39 @@ body{
 /* Accessibility helpers */
 .sr-only{ position:absolute; left:-9999px; top:auto; width:1px; height:1px; overflow:hidden; }
 
+/* Footer */
+.footer{
+  background: var(--panel);
+  border-top: 1px solid var(--line);
+  padding: 40px 0 20px;
+  color: var(--muted);
+}
+.footer__content{
+  display:grid;
+  grid-template-columns: 1fr 1fr 240px;
+  gap: 28px;
+  align-items: start;
+  padding-bottom: 18px;
+}
+.footer__col h3{ margin:0 0 10px 0; color:var(--text); font-size:16px; }
+.footer__col p, .footer__col a{ margin:6px 0; color:var(--muted); font-size:14px; text-decoration:none; }
+.footer__col a:hover{ color:var(--text); }
+
+.socials{ display:flex; gap:10px; align-items:center; }
+.socials a{ display:inline-flex; width:36px; height:36px; align-items:center; justify-content:center; background:var(--bg); border-radius:8px; border:1px solid var(--line); color:var(--muted); text-decoration:none; }
+.socials a:hover{ color:var(--brand); border-color:rgba(220,38,38,0.16); transform:translateY(-2px); }
+
+.footer__bottom{ border-top:1px solid var(--line); padding-top:14px; font-size:13px; color:#8b8f98; }
+
+@media (max-width: 1023px){
+  .footer__content{ grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 640px){
+  .footer__content{ grid-template-columns: 1fr; gap:16px; }
+  .socials a{ width:34px; height:34px; }
+}
+
 /* =========================
    RESPONSIVIDADE
    Desktop: >= 1024px (padrão)

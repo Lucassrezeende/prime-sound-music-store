@@ -111,45 +111,26 @@
 
   </main>
 
-  <!-- RODAPÉ -->
+  <!-- RODAPÉ (enxuto: máximo 3 linhas) -->
   <footer class="footer">
-    <!-- Topo do rodapé: endereços / bloco central / selo SSL -->
-    <div class="footer__top">
-      <div class="footer__content">
-        <div class="footer__addresses">
-          <div class="footer__col">
-            <h3>Loja Física - Unidade São Paulo</h3>
-            <p>Avenida Otto Baumgart, 800 - Vila Guilherme - São Paulo/SP</p>
-            <p>(11) 99204-4690 | (11) 94048-1246 | (11) 2975-2711 - Ramal 104</p>
-            <p>Segunda a Sexta: das 10:00 às 18:00</p>
-            <p>Sábados: das 10:00 às 14:00</p>
-          </div>
-
-          <div class="footer__col">
-            <h3>Loja Física - Unidade Curitiba</h3>
-            <p>Al. Dom Pedro II, 699 - Loja 06 - Batel - Curitiba/PR</p>
-            <p>(11) 97659-2039 | (11) 91336-7983 | (11) 2975-2711 - Ramal 121</p>
-            <p>Segunda a Sexta: das 10:00 às 19:00</p>
-            <p>Sábados: das 10:00 às 15:00</p>
-          </div>
-        </div>
-
-        <div class="footer__center">
-          <!-- MEDIA: Inserir logo central (ex: /assets/logo-footer.png) -->
-          <div class="brand">PRIME SOUND</div>
-          <p>Prime Sound Com. Imp. Dist. Ltda. • CNPJ: 00.000.000/0000-00</p>
-          <p>Endereço: Avenida Otto Baumgart, 800 - Galpões 3 e 4 - São Paulo - CEP 02049-000</p>
-        </div>
-
-        <div class="footer__ssl">
-          <!-- MEDIA: Inserir selo SSL aqui (ex: /assets/ssl-badge.png) -->
-          <img src="/assets/ssl-badge.png" alt="Selo SSL" data-media="ssl-badge" />
-        </div>
+    <div class="container footer--compact">
+      <!-- Linha 1: endereços resumidos -->
+      <div class="footer__row footer__row--top">
+        São Paulo: Av. Otto Baumgart, 800 — Curitiba: Al. Dom Pedro II, 699
       </div>
-    </div>
 
-    <div class="footer__bottom">
-      © <span id="year"></span> Prime Sound - Todos os direitos reservados.
+      <!-- Linha 2: identificação da empresa (logo/brand opcional) -->
+      <div class="footer__row footer__row--center">
+        <!-- MEDIA: Substituir por imagem de logo se desejar (ex: /assets/logo-footer.png) -->
+        <span class="brand">PRIME SOUND</span> • CNPJ: 00.000.000/0000-00
+      </div>
+
+      <!-- Linha 3: copyright + selo/ícones sociais -->
+      <div class="footer__row footer__row--bottom">
+        © <span id="year"></span> Prime Sound — Todos os direitos reservados.
+        <!-- MEDIA: Inserir selo SSL ou ícones sociais aqui (ex: /assets/ssl-badge.png) -->
+        <img src="/assets/ssl-badge.png" alt="Selo SSL" class="footer__ssl" data-media="ssl-badge" />
+      </div>
     </div>
   </footer>
 

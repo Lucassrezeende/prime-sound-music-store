@@ -90,50 +90,24 @@ body{
 .footer{
   background: #0b0b0b;
   color: #e6e6e6;
-  padding: 28px 0 14px;
+  padding: 8px 0 8px;
 }
-.footer__top{
-  border-bottom: 1px solid rgba(255,255,255,0.06);
-  padding: 18px 0 22px;
-}
-.footer__content{
-  display: grid;
-  grid-template-columns: 1fr 560px 1fr;
-  gap: 24px;
-  align-items: start;
-  max-width: var(--container-max);
-  margin: 0 auto;
-  padding: 0 24px;
-}
-.footer__addresses{ display:flex; gap:20px; }
-.footer__col{ color:#ddd; }
-.footer__col h3{ margin:0 0 8px 0; color:#fff; font-size:14px; }
-.footer__col p{ margin:4px 0; font-size:13px; color:#d1d5db; }
-.footer__ssl{ display:flex; justify-content:flex-end; }
-.footer__ssl img{ width:84px; height:auto; display:block; }
+.footer--compact{ display:flex; flex-direction:column; gap:6px; align-items:center; text-align:center; padding:6px 12px; }
+.footer__row{ width:100%; color:#d1d5db; font-size:13px; }
+.footer__row--top{ font-size:13px; color:#d1d5db; }
+.footer__row--center{ font-weight:700; color:#ffffff; font-size:14px; }
+.footer__row--bottom{ color:#9ca3af; display:flex; align-items:center; gap:8px; justify-content:center; }
+.footer__ssl{ width:64px; height:auto; display:inline-block; }
 
-.footer__center{
-  text-align:center;
-  color:#f8fafc;
-}
-.footer__center .brand{ font-weight:800; letter-spacing:1px; }
-.footer__center p{ margin:8px 0 0; font-size:13px; color:#cbd5e1; }
-
-.footer__bottom{ text-align:center; padding-top:18px; font-size:13px; color:#9ca3af; }
-
-@media (max-width: 1023px){
-  .footer__content{ grid-template-columns: 1fr; text-align:left; padding: 0 20px; }
-  .footer__center{ order: 2; }
-  .footer__ssl{ justify-content:flex-start; order:3; }
-  .footer__addresses{ flex-direction:column; gap:12px; }
+@media (min-width: 768px){
+  .footer--compact{ gap:8px; }
+  .footer__row{ font-size:14px; }
+  .footer__row--top{ max-width:980px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
 }
 
-@media (max-width: 640px){
-  .footer{ padding: 20px 0 12px; }
-  .footer__content{ padding: 0 16px; }
-  .footer__ssl img{ width:64px; }
-  .footer__col p{ font-size:12px; }
-  .footer__bottom{ font-size:12px; }
+@media (max-width: 420px){
+  .footer__row{ font-size:12px; }
+  .footer__ssl{ width:48px; }
 }
 
 /* =========================

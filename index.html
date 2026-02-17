@@ -1,236 +1,158 @@
 <!doctype html>
 <html lang="pt-br">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Prime Sound | Instrumentos Musicais</title>
-    <link rel="stylesheet" href="./styles.css" />
-  </head>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prime Sound</title>
+  <!-- MEDIA: Adicione aqui o favicon do site (ex: /assets/favicon.ico) -->
+  <!-- MEDIA: Adicione aqui a imagem Open Graph (og:image) para compartilhamento em redes sociais -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
 
-  <body>
-    <!-- Topbar -->
-    <div class="topbar">
-      <div class="container topbar__content">
-        <span>Frete grátis a partir de R$ 399</span>
-        <span>10x sem juros • PIX com desconto</span>
+  <header class="header">
+    <div class="container header__content">
+      <!-- MEDIA: Opcional - substitua pelo logo em imagem (ex: /assets/logo-34x34.png) -->
+      <!-- MEDIA: Exemplo: <img src="/assets/logo-34x34.png" alt="Prime Sound" width="34" height="34" data-media="logo"> -->
+      <h1 class="brand">Prime Sound</h1>
+      <nav class="menu">
+        <a href="#sobre">Sobre a loja</a>
+        <a href="#produtos">Produtos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- SOBRE -->
+    <section id="sobre" class="section about fade-in">
+      <div class="about__media">
+        <!-- MEDIA: Imagem quadrada da loja. Substitua por imagem real (ex: /assets/store-600x600.jpg). -->
+        <img
+          src="https://fake-api-tau.vercel.app/ebac_sports/bola.webp"
+          alt="Imagem da loja"
+          width="600"
+          height="600"
+          loading="lazy"
+          data-media="about-image"
+        />
+      </div>
+
+      <div class="about__content">
+        <h2 class="title">Sobre a loja</h2>
+        <div class="divider"></div>
+
+        <p>
+          A Prime Sound é uma loja especializada em instrumentos musicais,
+          oferecendo qualidade e variedade para músicos de todos os níveis.
+        </p>
+        <p>
+          Trabalhamos com guitarras, violões, teclados, pedais e acessórios.
+          Nossa missão é entregar excelência em som e experiência.
+        </p>
+      </div>
+    </section>
+
+    <!-- PRODUTOS -->
+    <section id="produtos" class="section">
+      <h2 class="title">Produtos</h2>
+      <div class="divider"></div>
+
+      <div class="products">
+        <article class="product fade-in">
+          <!-- MEDIA: Imagem quadrada do produto (recomendado 600x600). Substitua src pelo arquivo real. -->
+          <img class="product__img"
+            src="https://fake-api-tau.vercel.app/ebac_sports/bola.webp"
+            alt="Guitarra elétrica" 
+            loading="lazy"
+            data-media="product-1" />
+          <h3 class="product__name">Guitarra Elétrica Modelo XPTO</h3>
+          <p class="product__desc">Som versátil e ótima pegada para palco.</p>
+          <button class="btn">Adicionar ao carrinho</button>
+        </article>
+
+        <article class="product fade-in">
+          <!-- MEDIA: Imagem quadrada do produto (ex: violao-600x600) -->
+          <img class="product__img"
+            src="https://fake-api-tau.vercel.app/ebac_sports/bola.webp"
+            alt="Violão acústico" 
+            loading="lazy"
+            data-media="product-2" />
+          <h3 class="product__name">Violão Acústico Modelo XPTO</h3>
+          <p class="product__desc">Timbre equilibrado para estudo.</p>
+          <button class="btn">Adicionar ao carrinho</button>
+        </article>
+
+        <article class="product fade-in">
+          <!-- MEDIA: Imagem quadrada do produto (ex: teclado-600x600) -->
+          <img class="product__img"
+            src="https://fake-api-tau.vercel.app/ebac_sports/bola.webp"
+            alt="Teclado musical" 
+            loading="lazy"
+            data-media="product-3" />
+          <h3 class="product__name">Teclado 61 Teclas Modelo XPTO</h3>
+          <p class="product__desc">Funções essenciais para evolução.</p>
+          <button class="btn">Adicionar ao carrinho</button>
+        </article>
+
+        <article class="product fade-in">
+          <!-- MEDIA: Imagem quadrada do produto (ex: pedal-600x600) -->
+          <img class="product__img"
+            src="https://fake-api-tau.vercel.app/ebac_sports/bola.webp"
+            alt="Pedal de efeito" 
+            loading="lazy"
+            data-media="product-4" />
+          <h3 class="product__name">Pedal Overdrive Modelo XPTO</h3>
+          <p class="product__desc">Drive quente e definido.</p>
+          <button class="btn">Adicionar ao carrinho</button>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- RODAPÉ -->
+  <footer class="footer">
+    <div class="container footer__content">
+      <div>
+        <h3>Prime Sound</h3>
+        <p>Rua Harmonia Musical, 123</p>
+        <p>Bairro Centro</p>
+        <p>São Paulo - SP</p>
+        <p>CEP: 01000-000</p>
+      </div>
+
+      <div>
+        <h4>Contato</h4>
+        <p>Email: contato@primesound.com</p>
+        <p>Telefone: (11) 99999-9999</p>
       </div>
     </div>
 
-    <!-- Header -->
-    <header class="header">
-      <div class="container header__content">
-        <a class="logo" href="#">
-          <span class="logo__mark">♪</span>
-          <span class="logo__text">Prime Sound</span>
-        </a>
+    <div class="footer__bottom">
+      © <span id="year"></span> Prime Sound - Todos os direitos reservados.
+      <!-- MEDIA: Adicione ícones sociais (SVG/PNG) e links aqui. Ex: /assets/instagram.svg -->
+    </div>
+  </footer>
 
-        <form class="search" role="search">
-          <input
-            type="search"
-            placeholder="Busque por guitarras, teclados, pedais..."
-            aria-label="Buscar produtos"
-          />
-          <button type="submit">Buscar</button>
-        </form>
+  <!-- JS -->
+  <script>
+    // Ano automático
+    document.getElementById("year").textContent = new Date().getFullYear();
 
-        <div class="actions" aria-label="Ações">
-          <a class="iconBtn" href="#conta" aria-label="Minha conta">Conta</a>
-          <a class="iconBtn" href="#favoritos" aria-label="Favoritos">Favoritos</a>
-          <a class="iconBtn iconBtn--cart" href="#carrinho" aria-label="Carrinho">
-            Carrinho <span class="badge">2</span>
-          </a>
-        </div>
-      </div>
+    // Animação ao aparecer na tela
+    const elements = document.querySelectorAll('.fade-in');
 
-      <!-- Category nav -->
-      <nav class="catnav" aria-label="Categorias">
-        <div class="container catnav__content">
-          <a href="#produtos" class="catnav__item">Cordas</a>
-          <a href="#produtos" class="catnav__item">Teclas</a>
-          <a href="#produtos" class="catnav__item">Bateria & Percussão</a>
-          <a href="#produtos" class="catnav__item">Áudio</a>
-          <a href="#produtos" class="catnav__item">Acessórios</a>
-          <a href="#sobre" class="catnav__item catnav__item--highlight">Sobre</a>
-        </div>
-      </nav>
-    </header>
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if(entry.isIntersecting){
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.2 });
 
-    <main>
-      <!-- Hero -->
-      <section class="hero">
-        <div class="container hero__content">
-          <div class="hero__text">
-            <h1>Seu som começa aqui</h1>
-            <p>
-              Instrumentos e acessórios selecionados: guitarras, teclados, pedais,
-              microfones e muito mais.
-            </p>
+    elements.forEach(el => observer.observe(el));
+  </script>
 
-            <div class="hero__cta">
-              <a class="btn btn--primary" href="#produtos">Ver vitrine</a>
-              <a class="btn btn--ghost" href="#sobre">Conhecer a loja</a>
-            </div>
-
-            <ul class="hero__bullets">
-              <li>Garantia e suporte</li>
-              <li>Envio rápido</li>
-              <li>Pagamento facilitado</li>
-            </ul>
-          </div>
-
-          <div class="hero__card" aria-hidden="true">
-            <div class="hero__cardBadge">Destaque</div>
-            <div class="hero__cardTitle">Coleção de Cordas</div>
-            <div class="hero__cardText">
-              Modelos para iniciante, intermediário e pro.
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Sobre (2 colunas) -->
-      <section id="sobre" class="section">
-        <div class="container">
-          <h2 class="section__title">Sobre a loja</h2>
-
-          <div class="about">
-            <div class="about__image">
-              <img
-                src="https://fake-api-tau.vercel.app/ebac_sports/bola.webp"
-                alt="Foto ilustrativa da loja"
-                width="800"
-                height="800"
-                loading="lazy"
-              />
-            </div>
-
-            <div class="about__text">
-              <p>
-                A Prime Sound é uma loja virtual focada em instrumentos musicais e acessórios.
-                Aqui você encontra uma curadoria direta ao ponto: categoria, vitrine e compra rápida.
-              </p>
-              <p>
-                Nosso layout foi pensado para funcionar bem em desktop, tablet e mobile, com
-                navegação por categorias, busca e cards de produto padronizados.
-              </p>
-              <p>
-                Troque as imagens e textos pelos seus (produtos reais, fotos e preços) quando quiser.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Produtos (4 lado a lado no desktop) -->
-      <section id="produtos" class="section section--alt">
-        <div class="container">
-          <div class="section__head">
-            <h2 class="section__title">Vitrine</h2>
-            <a class="section__link" href="#produtos">Ver todos →</a>
-          </div>
-
-          <div class="products">
-            <article class="card">
-              <img
-                class="card__img"
-                src="https://fake-api-tau.vercel.app/ebac_sports/bola.webp"
-                alt="Guitarra elétrica"
-                width="600"
-                height="600"
-                loading="lazy"
-              />
-              <h3 class="card__title">Guitarra Elétrica</h3>
-              <p class="card__desc">Som versátil, braço confortável e ótimo sustain para palco e estúdio.</p>
-              <div class="card__footer">
-                <span class="price">R$ 2.499,00</span>
-                <button class="btn btn--block" type="button">Adicionar ao carrinho</button>
-              </div>
-            </article>
-
-            <article class="card">
-              <img
-                class="card__img"
-                src="https://fake-api-tau.vercel.app/ebac_sports/bola.webp"
-                alt="Violão acústico"
-                width="600"
-                height="600"
-                loading="lazy"
-              />
-              <h3 class="card__title">Violão Acústico</h3>
-              <p class="card__desc">Timbre equilibrado para estudo e apresentações. Conforto na pegada.</p>
-              <div class="card__footer">
-                <span class="price">R$ 1.199,00</span>
-                <button class="btn btn--block" type="button">Adicionar ao carrinho</button>
-              </div>
-            </article>
-
-            <article class="card">
-              <img
-                class="card__img"
-                src="https://fake-api-tau.vercel.app/ebac_sports/bola.webp"
-                alt="Teclado musical"
-                width="600"
-                height="600"
-                loading="lazy"
-              />
-              <h3 class="card__title">Teclado 61 Teclas</h3>
-              <p class="card__desc">Sons essenciais, ritmos e funções para evoluir rápido no aprendizado.</p>
-              <div class="card__footer">
-                <span class="price">R$ 1.899,00</span>
-                <button class="btn btn--block" type="button">Adicionar ao carrinho</button>
-              </div>
-            </article>
-
-            <article class="card">
-              <img
-                class="card__img"
-                src="https://fake-api-tau.vercel.app/ebac_sports/bola.webp"
-                alt="Pedal de efeito"
-                width="600"
-                height="600"
-                loading="lazy"
-              />
-              <h3 class="card__title">Pedal Overdrive</h3>
-              <p class="card__desc">Drive quente e definido. Ideal para blues, rock e solos com presença.</p>
-              <div class="card__footer">
-                <span class="price">R$ 499,00</span>
-                <button class="btn btn--block" type="button">Adicionar ao carrinho</button>
-              </div>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <footer class="footer" id="contato">
-        <div class="container footer__content">
-          <div class="footer__col">
-            <strong>Prime Sound</strong>
-            <p>Instrumentos e acessórios • Compra rápida • Suporte</p>
-          </div>
-
-          <div class="footer__col">
-            <strong>Atendimento</strong>
-            <a href="#">Trocas e devoluções</a>
-            <a href="#">Frete e prazos</a>
-            <a href="#">Fale conosco</a>
-          </div>
-
-          <div class="footer__col">
-            <strong>Redes</strong>
-            <a href="#">Instagram</a>
-            <a href="#">YouTube</a>
-            <a href="#">TikTok</a>
-          </div>
-        </div>
-
-        <div class="container footer__bottom">
-          <span>© <span id="year"></span> Prime Sound. Todos os direitos reservados.</span>
-        </div>
-      </footer>
-    </main>
-
-    <script>
-      document.getElementById("year").textContent = new Date().getFullYear();
-    </script>
-  </body>
+</body>
 </html>
